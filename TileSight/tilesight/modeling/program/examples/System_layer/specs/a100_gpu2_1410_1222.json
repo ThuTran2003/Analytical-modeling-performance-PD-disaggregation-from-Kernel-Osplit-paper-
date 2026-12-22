@@ -1,0 +1,58 @@
+{
+  "name": "NVIDIA A100-PCIE-40GB @ 1413 MHz",
+  "device": {
+    "sm_count": 108,
+    "l2_bytes": 41943040,
+    "hbm_bytes": 42405855232,
+    "sm_clock_ghz": 1.4127392101
+  },
+  "compute": {
+    "tensor_fp16_tflops": 284.134,
+    "cuda_fp32_tflops": 18.7245715772,
+    "cuda_fp16_tflops": 36.3901702788,
+    "cuda_fp64_tflops": 9.59063449263,
+    "sfu_exp2_tops": 2.42559553016
+  },
+  "memory": {
+    "dram_gbps": 1467.223897,
+    "dram_gbps_blocks": 432,
+    "l2_gbps": 2826.63261656,
+    "smem_bytes_per_cycle_per_sm": 380.444363818
+  },
+  "latency": {
+    "l2_load_ns": 207.3,
+    "dram_load_ns": 392.2,
+    "l2_load_cycles_microbench": 286.065917969,
+    "launch_host_submit_us": 1.76586694336,
+    "launch_empty_kernel_us": 1.74950005021
+  },
+  "beta_block": {
+    "concurrent_blocks": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      64,
+      108,
+      216
+    ],
+    "gbps_per_block": [
+      53.6,
+      54.5,
+      53.4,
+      51.7,
+      48.2,
+      37.5,
+      21.5,
+      13.4,
+      7.0
+    ]
+  },
+  "sources": {
+    "microbench_dir": "../../Throughput_layer/pd_e2e/calib/calib_gpu2_1410_1222",
+    "probe_file": "../../Throughput_layer/pd_e2e/calib/calib_gpu2_1410_1222/eq14/eq14_probe_out.txt",
+    "dram_gbps": "median of dram_read_cg samples at the block count with the highest median"
+  }
+}

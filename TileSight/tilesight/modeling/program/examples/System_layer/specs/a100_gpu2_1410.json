@@ -1,0 +1,58 @@
+{
+  "name": "NVIDIA A100-PCIE-40GB @ 1408 MHz",
+  "device": {
+    "sm_count": 108,
+    "l2_bytes": 41943040,
+    "hbm_bytes": 42405855232,
+    "sm_clock_ghz": 1.40816507711
+  },
+  "compute": {
+    "tensor_fp16_tflops": 283.984,
+    "cuda_fp32_tflops": 18.7245715772,
+    "cuda_fp16_tflops": 36.3901702788,
+    "cuda_fp64_tflops": 9.56471366109,
+    "sfu_exp2_tops": 2.42559553016
+  },
+  "memory": {
+    "dram_gbps": 1464.7947,
+    "dram_gbps_blocks": 432,
+    "l2_gbps": 2825.5042117,
+    "smem_bytes_per_cycle_per_sm": 380.444363818
+  },
+  "latency": {
+    "l2_load_ns": 207.3,
+    "dram_load_ns": 392.2,
+    "l2_load_cycles_microbench": 286.071777344,
+    "launch_host_submit_us": 1.8099855957,
+    "launch_empty_kernel_us": 1.85574998613
+  },
+  "beta_block": {
+    "concurrent_blocks": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      64,
+      108,
+      216
+    ],
+    "gbps_per_block": [
+      53.6,
+      54.5,
+      53.4,
+      51.7,
+      48.2,
+      37.5,
+      21.5,
+      13.4,
+      7.0
+    ]
+  },
+  "sources": {
+    "microbench_dir": "../../../../../../../Osplit/micro_benchmark/results/a100_gpu2_20261221/microbench",
+    "probe_file": "../../../../../../../Osplit/micro_benchmark/results/a100_gpu2_20261221/eq14/eq14_probe_out.txt",
+    "dram_gbps": "median of dram_read_cg samples at the block count with the highest median"
+  }
+}

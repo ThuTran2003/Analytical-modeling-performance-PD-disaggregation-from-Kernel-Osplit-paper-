@@ -1,0 +1,60 @@
+{
+  "name": "NVIDIA A100-PCIE-40GB @ 1408 MHz",
+  "device": {
+    "sm_count": 108,
+    "l2_bytes": 41943040,
+    "hbm_bytes": 42405855232,
+    "sm_clock_ghz": 1.40816190645
+  },
+  "compute": {
+    "tensor_fp16_tflops": 280.864,
+    "cuda_fp32_tflops": 18.7245715772,
+    "cuda_fp16_tflops": 36.483960095,
+    "cuda_fp64_tflops": 9.60364690642,
+    "sfu_exp2_tops": 2.42559553016
+  },
+  "memory": {
+    "dram_gbps": 1466.160168,
+    "dram_gbps_blocks": 432,
+    "l2_gbps": 2827.76192306,
+    "smem_bytes_per_cycle_per_sm": 380.444363818
+  },
+  "latency": {
+    "l2_load_ns": 200.9,
+    "dram_load_ns": 391.9,
+    "l2_load_cycles_microbench": 286.052490234,
+    "launch_host_submit_us": 2.37031030273,
+    "launch_empty_kernel_us": 2.34699994326,
+    "host_step_us": 194.0
+  },
+  "beta_block": {
+    "concurrent_blocks": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      64,
+      108,
+      216
+    ],
+    "gbps_per_block": [
+      54.2,
+      54.5,
+      53.7,
+      51.8,
+      46.9,
+      37.8,
+      21.3,
+      13.4,
+      7.0
+    ]
+  },
+  "sources": {
+    "microbench_dir": "../../Throughput_layer/pd_e2e/calib/calib_gpu3_1410_1222",
+    "probe_file": "../../Throughput_layer/pd_e2e/calib/calib_gpu3_1410_1222/eq14/eq14_probe_out.txt",
+    "dram_gbps": "median of dram_read_cg samples at the block count with the highest median",
+    "host_step_us": "PROVISIONAL 2026-12-22: mean over 11 of 60 PD bench cells of the per-cell mean exposed host time per pure decode step on D (GPU idle between steps = period - GPU busy), nsys, agentx/pd_1p1d/bench/results_nsys/thost_summary.csv (thost_from_nsys.py); update when the sweep ends"
+  }
+}
